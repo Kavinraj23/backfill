@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Downloaded model files (large)
+.cache/
+
+# Local settings and secrets
+.env
+.claude/settings.local.json
+
+# macOS
+.DS_Store
